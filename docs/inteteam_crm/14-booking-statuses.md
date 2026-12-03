@@ -48,3 +48,6 @@ Once created, you and your team can change a booking's status:
 - **From the booking detail page:** Click the status dropdown in the header
 
 Changes take effect immediately and are recorded in the booking history.
+
+To have the status change by itself when you reply to a customer and when they answer, see
+[Status Follows the Conversation](17-status-follows-conversation.md).
