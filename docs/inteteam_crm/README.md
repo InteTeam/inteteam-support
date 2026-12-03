@@ -24,6 +24,7 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [14 - Stage Statuses](14-booking-statuses.md) — Custom sub-statuses
 - [15 - Task Templates](15-booking-todos.md) — Reusable checklists
 - [16 - Booking Forms](16-booking-forms.md) — Website embed forms
+- [17 - Status Follows the Conversation](17-status-follows-conversation.md) — Status changes when you reply and when the customer answers
 
 ### 3. Barcode & Labels
 - [20 - Scanning Barcodes](20-barcode-scanning.md) — Camera + USB scanner
