@@ -16,8 +16,8 @@ button at the top right, the fan menu is off for your company and nothing below 
 Look for a small blue tab on the **right edge** of the screen, halfway down. Click it and a half
 circle opens with the page's actions:
 
-- **Branch**: choose which branch's calendar you see. The branch you are looking at is shown next to
-  the month name, for example **TES Test Company (Main)**
+- **The branch you are looking at**, for example **TES · Test Company (Main)**: click it to choose
+  another branch. The branch is also shown next to the month name
 - **New Visit**: opens the New Visit form, the same form as before
 - **Show surnames** / **Hide surnames**: shows or hides customer surnames on the calendar. This is
   remembered in this browser only
@@ -50,7 +50,7 @@ In the fan on the right edge: click the blue tab, then **New Visit**. Or click a
 Open the fan on the right edge and click **Show surnames**. Click **Hide surnames** to hide them again.
 
 **How do I change branch?**
-Open the fan, click **Branch**, then pick the branch.
+Open the fan, click the first item (it shows the branch you are looking at), then pick the branch.
 
 **I don't see the blue tab.**
 The fan only shows on pages that have actions in it. Today that is the scheduler. If it is missing
