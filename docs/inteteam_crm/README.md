@@ -25,6 +25,7 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [15 - Task Templates](15-booking-todos.md) — Reusable checklists
 - [16 - Booking Forms](16-booking-forms.md) — Website embed forms
 - [17 - Status Follows the Conversation](17-status-follows-conversation.md) — Status changes when you reply and when the customer answers
+- [18 - Enquiry Follow-up Settings](18-enquiry-follow-up-settings.md) — Follow-up hours, enquiry status and booked status
 
 ### 3. Barcode & Labels
 - [20 - Scanning Barcodes](20-barcode-scanning.md) — Camera + USB scanner
