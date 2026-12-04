@@ -49,6 +49,7 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [51 - Scheduler Settings](51-scheduler-settings.md) — Locations, hours, holidays
 - [52 - Visit Types](52-visit-types.md) — Your own visit types (Drop off, Collection…), editing a visit
 - [53 - Visit Type Colours](53-visit-type-colours.md) — Coloured stripe, legend and filter per visit type
+- [57 - Turn a Visit into an Enquiry and Back](57-turn-a-visit-into-an-enquiry-and-back.md) — Make enquiry on a visit, Book a visit on the Enquiries
 
 ### 7. Communication
 - [60 - Conversations](60-conversations.md) — Unified inbox (WhatsApp, SMS, Tickets)
