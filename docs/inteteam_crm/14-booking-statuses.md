@@ -51,3 +51,6 @@ Changes take effect immediately and are recorded in the booking history.
 
 To have the status change by itself when you reply to a customer and when they answer, see
 [Status Follows the Conversation](17-status-follows-conversation.md).
+
+To choose which status a new booking starts in, and a separate one for a booking that comes with a
+visit, see [New Booking Status](19-new-booking-status.md).
