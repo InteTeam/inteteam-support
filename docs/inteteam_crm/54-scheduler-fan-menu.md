@@ -37,6 +37,7 @@ You can still click an **empty time slot** in the calendar to add a visit at tha
 
 - **←** and **→**: back or forward one day, week or month
 - **T**: today
+- **N**: opens the New Visit form
 - **Esc**: closes the open window, or the fan
 
 Click the **(?)** at the end of the second row for a short list of the fan's items and the keys.
@@ -44,7 +45,8 @@ Click the **(?)** at the end of the second row for a short list of the fan's ite
 ## Common Questions
 
 **Where is the New Visit button?**
-In the fan on the right edge: click the blue tab, then **New Visit**. Or click an empty time slot.
+In the fan on the right edge: click the blue tab, then **New Visit**. Or press **N**, or click an empty
+time slot.
 
 **How do I show customer surnames in the scheduler?**
 Open the fan on the right edge and click **Show surnames**. Click **Hide surnames** to hide them again.
