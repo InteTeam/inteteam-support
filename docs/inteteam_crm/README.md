@@ -52,6 +52,7 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [53 - Visit Type Colours](53-visit-type-colours.md) — Coloured stripe, legend and filter per visit type
 - [54 - Scheduler Fan Menu](54-scheduler-fan-menu.md) — Where New Visit, Branch and surnames went when the fan menu is on
 - [55 - Scheduler: Enquiries](55-scheduler-enquiries.md) — Who answered, who is overdue, who is waiting after our reply
+- [56 - Scheduler: Give a Customer More Time](56-scheduler-enquiry-more-time.md) — +24h and Follow up on… on the Enquiries
 
 ### 7. Communication
 - [60 - Conversations](60-conversations.md) — Unified inbox (WhatsApp, SMS, Tickets)
