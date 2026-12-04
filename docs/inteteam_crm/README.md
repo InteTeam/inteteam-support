@@ -26,6 +26,7 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [15 - Task Templates](15-booking-todos.md) — Reusable checklists
 - [16 - Booking Forms](16-booking-forms.md) — Website embed forms
 - [17 - Status Follows the Conversation](17-status-follows-conversation.md) — Status changes when you reply and when the customer answers
+- [18 - Enquiry Follow-up Settings](18-enquiry-follow-up-settings.md) — Follow-up hours, enquiry status and booked status
 
 ### 3. Barcode & Labels
 - [20 - Scanning Barcodes](20-barcode-scanning.md) — Camera + USB scanner
@@ -50,6 +51,11 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [51 - Scheduler Settings](51-scheduler-settings.md) — Locations, hours, holidays
 - [52 - Visit Types](52-visit-types.md) — Your own visit types (Drop off, Collection…), editing a visit
 - [53 - Visit Type Colours](53-visit-type-colours.md) — Coloured stripe, legend and filter per visit type
+- [54 - Scheduler Fan Menu](54-scheduler-fan-menu.md) — Where New Visit, Branch and surnames went when the fan menu is on
+- [55 - Scheduler: Enquiries](55-scheduler-enquiries.md) — Who answered, who is overdue, who is waiting after our reply
+- [56 - Scheduler: Give a Customer More Time](56-scheduler-enquiry-more-time.md) — +24h and Follow up on… on the Enquiries
+- [57 - Turn a Visit into an Enquiry and Back](57-turn-a-visit-into-an-enquiry-and-back.md) — Make enquiry on a visit, Book a visit on the Enquiries
+- [58 - Link a Ticket to a Booking](58-link-a-ticket-to-a-booking.md) — Booking block on a ticket; replies move the booking's status
 
 ### 7. Communication
 - [60 - Conversations](60-conversations.md) — Unified inbox (WhatsApp, SMS, Tickets)
