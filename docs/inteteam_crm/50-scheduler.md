@@ -28,6 +28,8 @@ If you have multiple locations, use the **location dropdown** to switch between 
 
 ### Privacy Toggle
 
+With the fan menu on, these buttons are in a fan on the right edge, see [Scheduler Fan Menu](54-scheduler-fan-menu.md).
+
 Click the **eye icon** to hide/show customer surnames on the calendar (useful when screen-sharing or when the screen is visible to other customers).
 
 ### Visit Type Colours
