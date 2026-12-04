@@ -58,7 +58,8 @@ The tick box is **not** shown when:
 
 ## When the Customer Answers
 
-When the customer sends an SMS or WhatsApp message in a linked conversation, the booking moves to the
+When the customer sends an SMS or WhatsApp message in a linked conversation, or answers on a support
+ticket linked to the booking, the booking moves to the
 "When the customer answers" status, **but only if it is still in the "When we reply" status** of its
 stage. If someone has already moved the booking on (for example to "Repairing"), the customer's
 message does not change it.
@@ -80,7 +81,8 @@ message does not change it.
 | WhatsApp text reply in Conversations | Yes |
 | AI draft approved in Conversations | Yes |
 | WhatsApp **template** or photo/file | No, these have no tick box |
-| Support ticket replies | No |
+| Support ticket reply, once the ticket is linked to a booking (see [Link a Ticket to a Booking](58-link-a-ticket-to-a-booking.md)) | Yes |
+| Support ticket reply, ticket not linked | No |
 | Email, phone calls | No |
 
 ## Seeing What Changed
