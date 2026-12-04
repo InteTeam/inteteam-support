@@ -11,10 +11,13 @@ shows on the scheduler's Enquiries. When they're ready, book a visit straight fr
 ## Before You Start
 
 - You need the Enquiries on the scheduler (see [Scheduler: Enquiries](55-scheduler-enquiries.md))
-- An admin picks two statuses in **Bookings -> Settings -> Enquiry follow-up**:
-  - **Enquiry status**: needed for **Make enquiry**
-  - **Booked status**: needed for **Book a visit**
-- While a status is not picked, its button is hidden
+- **Make enquiry** needs an **Enquiry status**, picked by an admin in **Bookings -> Settings ->
+  Stage Statuses**, card **Enquiry follow-up**
+- **Book a visit** moves the enquiry to your **New booking with a visit** status (or your New booking
+  status when that is not set), on the card **New booking status** (see
+  [New Booking Status](19-new-booking-status.md))
+- A button is hidden while its status can't be used: no enquiry status, or the status Book a visit
+  would use is itself one of your enquiry statuses
 - You need the **Full Access** role or higher
 
 ## Make Enquiry: the Customer Can't Come
@@ -45,7 +48,7 @@ already moved past **Incoming**.
 What happens:
 
 - The visit is booked, with the normal confirmation to the customer
-- The booking moves to your booked status and leaves the **Enquiries**
+- The booking moves to your **New booking with a visit** status and leaves the **Enquiries**
 - Any **Follow up on…** date on it is removed
 
 Adding a visit from the booking page does the same for a booking that is an enquiry. A booking that
@@ -63,5 +66,7 @@ click **Make enquiry**. It moves to the Enquiries so you can chase it.
 Scheduler -> Enquiries, click **Book a visit** on the card, fill in the form, click **Add Visit**.
 
 **I don't see Make enquiry or Book a visit.**
-An admin needs to pick the enquiry status and the booked status in Bookings -> Settings -> Enquiry
-follow-up. You also need the Full Access role or higher.
+For **Make enquiry**, an admin needs to pick the enquiry status (Bookings -> Settings -> Stage
+Statuses, card Enquiry follow-up). For **Book a visit**, pick a **New booking with a visit** status
+that is not one of your enquiry statuses (card New booking status). You also need the Full Access role
+or higher.
