@@ -15,6 +15,7 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [02 - Company Setup](02-company-setup.md) — Company details, email settings, theme
 - [03 - Team Members](03-team-members.md) — Invite users, roles, disable/remove
 - [04 - Two-Factor Authentication](04-two-factor.md) — 2FA setup, recovery codes
+- [06 - Your Shortcuts](06-your-shortcuts.md) — Up to 8 of your own links in a tab on the left edge
 
 ### 2. Bookings
 - [10 - Bookings Overview](10-bookings-overview.md) — Stages, lists, searching
