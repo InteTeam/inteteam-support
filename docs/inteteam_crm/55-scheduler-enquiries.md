@@ -15,7 +15,7 @@ are working on (for example you sent the customer an update and need an answer) 
   **E** does nothing, ask us to switch it on for your company
 - At least one status must be set up, otherwise there is nothing to list:
   - the **enquiry status** and the follow-up hours (see [Enquiry Follow-up Settings](18-enquiry-follow-up-settings.md))
-  - the "When we reply to the customer" and "When the customer replies" statuses for **Incoming**,
+  - the "When we reply to the customer" and "When the customer answers" statuses for **Incoming**,
     and for **Undergoing** and **Completed** if you want jobs on the list too (see
     [Status Follows the Conversation](17-status-follows-conversation.md))
 
@@ -73,12 +73,12 @@ On the scheduler, open the right-hand menu and click **Enquiries** (or press **E
 **Overdue** group: those are the customers who haven't answered within your follow-up time.
 
 **A technician sent the customer an update on a job. How do I see if they never answered?**
-Pick the **Undergoing** reply statuses first (Bookings -> Settings -> Stage Statuses -> Reply status
-rules, Undergoing row). Then reply to the customer with the "set status" box ticked. The job appears
+Pick the **Undergoing** statuses first (Bookings -> Settings -> Stage Statuses, card **Status when
+messaging the customer**, Undergoing row). Then reply to the customer with the "set status" box ticked. The job appears
 under **Enquiries** with the label **Job**, and moves to **Overdue** if they don't answer in time.
 
 **Can I chase customers whose repair is finished but not collected?**
-Yes. Pick the **Completed** reply statuses (same card, Completed row), for example "Ready, waiting for
+Yes. Pick the **Completed** statuses (same card, Completed row), for example "Ready, waiting for
 collection". Those bookings appear with the label **Completed**.
 
 **A customer I replied to isn't on the list.**
