@@ -1,7 +1,8 @@
 # Scheduler: Give a Customer More Time
 
-On the scheduler's Enquiries, push one enquiry back by a day, or pick the day you want to follow it
-up, for example for a long job or a large contract.
+On the scheduler's Enquiries, push one enquiry or job back by a day, or pick the day you want to
+follow it up, for example for a long job or a large contract. It works the same on cards labelled
+**Enquiry**, **Job** and **Completed**.
 
 **Scheduler -> Enquiries -> a card in Overdue or Waiting -> +24h / Follow up on…**
 
@@ -54,6 +55,10 @@ Use it for long jobs and contracts that take weeks or months.
 
 **How do I give a customer one more day?**
 Scheduler -> Enquiries, find the card, click **+24h**.
+
+**Can I give a job one more day before I chase?**
+Yes. Job and Completed cards in **Overdue** or **Waiting** have the same **+24h** and
+**Follow up on…** buttons as enquiries.
 
 **How do I set a follow-up for a long contract?**
 Scheduler -> Enquiries, on the card click **Follow up on…**, pick the day (up to one year ahead),
