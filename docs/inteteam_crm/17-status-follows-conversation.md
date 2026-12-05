@@ -34,6 +34,10 @@ Only **Admins** and **Full Access** team members can save these settings. Other 
 Each dropdown only lists the statuses of its own stage. You can set one stage and leave the others on
 **Don't change**.
 
+If Enquiry follow-up is switched on for your company, bookings in these statuses show on the
+scheduler's **Enquiries** list, for every stage you set: new enquiries, jobs you are working on and
+finished jobs (see [Scheduler: Enquiries](55-scheduler-enquiries.md)).
+
 ## Replying From Conversations
 
 When you open a conversation in **Conversations** that is linked to a booking, and that booking's
