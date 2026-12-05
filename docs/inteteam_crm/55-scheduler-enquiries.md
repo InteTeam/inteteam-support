@@ -31,7 +31,7 @@ or choose **Back to calendar** in the right-hand menu.
 
 | Group | Who is in it | What to do |
 |---|---|---|
-| **Customer replied** | Bookings in your "When the customer replies" status | They answered: act now |
+| **Customer replied** | Bookings in your "When the customer answers" status | They answered: act now |
 | **Overdue** | Bookings in your enquiry status or a "When we reply" status for longer than your follow-up hours | Chase them |
 | **Waiting** | The same statuses, but the follow-up time hasn't passed yet | Nothing yet |
 
