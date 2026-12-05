@@ -54,3 +54,8 @@ OOR-HQ is the control plane for the Vintage Internet Project (VIP). It lets fami
 - [52 - Restoring a Project](52-restoring-a-project.md) — Bring an archived project back to active
 - [53 - Permanently Deleting a Project](53-permanently-deleting-a-project.md) — Two-step permanent delete, admin-only
 - [54 - Searching Mindmaps and Notes](54-searching-mindmaps-and-notes.md) — Search + pagination in Mindmaps and Notes tabs
+
+### Project Checklists
+- [60 - Project Checklists Overview](60-project-checklists-overview.md) — Groups, ticking, Take, dates, overdue, adding items and single checklists
+- [61 - Checklist Groups and Rounds](61-checklist-groups-and-rounds.md) — Project admins: groups, Start new round, archive, restore, delete
+- [62 - Checklist Templates](62-checklist-templates.md) — Company admins: templates and "days after the round start"
