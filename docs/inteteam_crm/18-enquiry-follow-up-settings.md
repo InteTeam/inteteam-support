@@ -25,7 +25,10 @@ Only **Admins** can save this card. Other roles can see it.
 3. **Follow up after (hours):** how long to wait for the customer's answer before the enquiry needs
    chasing. Any whole number from **1** to **168** (one week). It starts at **24**
 4. **Enquiry status:** the Incoming status for bookings that are still a question, with no visit booked
-5. Click **Save**
+5. **Notify admins when a technician replies** (on unless you switch it off): Admins and Full Access
+   team members get a bell for every note a technician adds. Off: answers still show on the Enquiries;
+   other technician notes only show on the booking (see [Message the Technician](13b-message-the-technician.md))
+6. Click **Save**
 
 The dropdown lists only your **Incoming** statuses. Choose **Not set** to leave it empty.
 
