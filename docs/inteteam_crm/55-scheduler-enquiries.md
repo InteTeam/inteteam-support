@@ -31,11 +31,13 @@ or choose **Back to calendar** in the right-hand menu.
 
 | Group | Who is in it | What to do |
 |---|---|---|
-| **Customer replied** | Bookings in your "When the customer answers" status | They answered: act now |
-| **Overdue** | Bookings in your enquiry status or a "When we reply" status for longer than your follow-up hours | Chase them |
+| **Replied** | Bookings in your "When the customer answers" or "When the technician answers" status | The customer or the technician answered: act now |
+| **Overdue** | Bookings in your enquiry status, a "When we reply" or a "When we message the team" status for longer than your follow-up hours | Chase them |
 | **Waiting** | The same statuses, but the follow-up time hasn't passed yet | Nothing yet |
 
-- Each card has a small label: **Enquiry** (Incoming), **Job** (Undergoing) or **Completed**
+- Each card has a small label: **Enquiry** (Incoming), **Job** (Undergoing) or **Completed**, plus
+  **Team** when it is waiting on, or was answered by, the technician rather than the customer
+  (see [Message the Technician](13b-message-the-technician.md))
 - Each card shows the customer's name, the booking reference, the status (with its colour) and
   either **Due** (when it turns overdue) or **Replied** (when the customer answered)
 - Times are shown in your company's time, whatever the clock on your computer says
@@ -74,7 +76,7 @@ On the scheduler, open the right-hand menu and click **Enquiries** (or press **E
 
 **A technician sent the customer an update on a job. How do I see if they never answered?**
 Pick the **Undergoing** statuses first (Bookings -> Settings -> Stage Statuses, card **Status when
-messaging the customer**, Undergoing row). Then reply to the customer with the "set status" box ticked. The job appears
+messaging the customer or the team**, Undergoing row). Then reply to the customer with the "set status" box ticked. The job appears
 under **Enquiries** with the label **Job**, and moves to **Overdue** if they don't answer in time.
 
 **Can I chase customers whose repair is finished but not collected?**

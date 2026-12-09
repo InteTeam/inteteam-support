@@ -24,10 +24,14 @@ Create them first on the same screen (see [Stage Statuses](14-booking-statuses.m
 Only **Admins** and **Full Access** team members can save these settings. Other roles can see them.
 
 1. Go to **Bookings -> Settings -> Stage Statuses**
-2. Scroll to the card **Status when messaging the customer**
-3. Each stage (**Incoming**, **Undergoing**, **Completed**) has two dropdowns:
+2. Scroll to the card **Status when messaging the customer or the team**
+3. Each stage (**Incoming**, **Undergoing**, **Completed**) has four dropdowns:
    - **When we reply to the customer**: the status the booking gets when you send a reply
    - **When the customer answers**: the status it gets when the customer writes back
+   - **When we message the team**: the status it gets when you add a note with **Notify assigned team**
+     ticked (see [Message the Technician](13b-message-the-technician.md))
+   - **When the technician answers**: the status it gets when the technician adds a note, only while
+     the booking is still in the "When we message the team" status
 4. Pick a status from that stage, or **Don't change**
 5. Click **Save**
 

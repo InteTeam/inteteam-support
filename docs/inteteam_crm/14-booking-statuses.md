@@ -25,8 +25,10 @@ Every company's **Completed** stage has a built-in **Cancelled** status — this
 1. Select the **stage** you want to add a status to
 2. Click **Add Status**
 3. Enter the **status name**
-4. Choose a **colour** for the badge
-5. Save
+4. Optional: **Customer sees as**, the name customers see in your customer portal. Leave it blank to keep
+   the status private (see [Choose What Customers See](14b-customer-status-names.md))
+5. Choose a **colour** for the badge
+6. Save
 
 The new status immediately becomes available in the status dropdown on all bookings in that stage.
 
@@ -35,7 +37,7 @@ The new status immediately becomes available in the status dropdown on all booki
 ## Managing Statuses
 
 - **Reorder** — drag and drop to change the order they appear in the dropdown
-- **Edit** — change the name or colour
+- **Edit** — change the name, the customer name or the colour
 - **Delete** — remove a status (only if no bookings are currently using it)
 
 ---
