@@ -23,6 +23,8 @@ User-facing documentation for the InteTeam CRM Admin role. Admins have full acce
 - [11 - Incoming Bookings](11-bookings-incoming.md) — Processing new bookings
 - [12 - Moving Through Stages](12-bookings-stages.md) — Forward, back, cancel
 - [13 - Booking Detail Page](13-booking-detail.md) — Tabs, actions, history
+- [13c - Give a Customer an Estimate](13c-booking-estimates.md) — Price, note, show, notify by SMS or email, change the message
+- [13d - Where Customers See Their Estimate](13d-where-customers-see-their-estimate.md) — For customers: price, note and earlier prices in their account
 - [14 - Stage Statuses](14-booking-statuses.md) — Custom sub-statuses
 - [15 - Task Templates](15-booking-todos.md) — Reusable checklists
 - [16 - Booking Forms](16-booking-forms.md) — Website embed forms
