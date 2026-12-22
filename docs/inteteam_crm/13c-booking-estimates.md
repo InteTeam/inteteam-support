@@ -51,6 +51,9 @@ You can do this once the price is shown. It's always your choice; nothing is sen
    SMS, how many texts it takes
 4. Click **Send SMS** or **Send email**
 
+If you send texts with an InteBox, the price shows as "120.00 GBP" in the SMS, because the box can't send the
+£ sign. Emails and the customer's account show £.
+
 A sent message can't be taken back. Each price can be sent once by SMS and once by email. A new price can
 be sent again.
 
@@ -61,7 +64,7 @@ Under the price you see what happened:
 | **Shown, customer not notified** | The price is in their account, but no message was sent |
 | **SMS waiting to be sent** | It is in the queue. With an InteBox, it changes once the text has gone out |
 | **SMS sent** with a time | It was sent |
-| **SMS failed** with a reason | It didn't go out. Click **Notify customer** to try again, or use the other way |
+| **SMS failed** with a reason | It didn't go out, or only part of a long text did. Click **Notify customer** to try again, or use the other way |
 
 Email shows the same.
 
