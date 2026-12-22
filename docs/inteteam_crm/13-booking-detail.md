@@ -90,6 +90,10 @@ Internal notes visible only to your team:
 - Notes are plain text: there is no bold, colour or other formatting
 - This works the same on the admin booking page and on the booking page in the team app
 
+### Estimate Tab
+
+The price you give the customer, if Inte.Team has switched this on for your company. See [Give a Customer an Estimate](13c-booking-estimates.md).
+
 ### Costs Tab
 
 Financial overview for this booking — costs, charges, and totals.
